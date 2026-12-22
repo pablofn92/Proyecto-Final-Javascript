@@ -1,4 +1,4 @@
-# 🧴 Perfumería Napoli — Simulador de E-commerce
+# 🧴 Perfumería Napoli — [Simulador de E-commerce](https://pablofn92.github.io/Proyecto-Final-Javascript/)
 
 Simulador interactivo de tienda online para **Perfumería Napoli** (productos de higiene personal y limpieza del hogar), desarrollado en **JavaScript Vanilla**, **HTML5** y **CSS3** como proyecto final para el curso de JavaScript de Coderhouse.
 
@@ -54,24 +54,6 @@ Simulador interactivo de tienda online para **Perfumería Napoli** (productos de
 ├── index.html             # Página principal (catálogo, buscador y alta de productos)
 └── README.md              # Documentación del proyecto
 ```
-
----
-
-## 🚀 Cómo ejecutar el proyecto localmente
-
-Debido a que el proyecto utiliza `fetch()` para leer el archivo `data/productos.json`, **no debe abrirse haciendo doble clic directo sobre `index.html`** (protocolo `file://`), ya que el navegador bloqueará la petición por políticas de seguridad (CORS).
-
-Para probarlo correctamente:
-
-1. **Clonar el repositorio:**
-   ```bash
-   git clone https://github.com
-   ```
-2. **Abrir con un servidor local:**
-   * **Opción A (VS Code):** Instala la extensión **Live Server**, haz clic derecho sobre `index.html` y selecciona *"Open with Live Server"*.
-   * **Opción B (GitHub Pages):** Accede directamente desde la URL desplegada en la sección *Deployments / Pages* del repositorio.
-
----
 
 ## 👨‍💻 Autor
 
