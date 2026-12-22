@@ -4,7 +4,7 @@
     "nombre": "Shampoo",
     "precio": 3000,
     "categoria": "Higiene",
-    "imagen": "./img/shampoo.jpg",
+    "imagen": "./assets/img/shampoo.jpg",
     "descripcion": "Shampoo para cabello suave",
     "stock": 0
   },
@@ -13,7 +13,7 @@
     "nombre": "Acondicionador",
     "precio": 3500,
     "categoria": "Higiene",
-    "imagen": "./img/acondicionador.jpg",
+    "imagen": "./assets/img/acondicionador.jpg",
     "descripcion": "Acondicionador hidratante",
     "stock": 8
   },
@@ -22,7 +22,7 @@
     "nombre": "Desengrasante",
     "precio": 2000,
     "categoria": "Limpieza",
-    "imagen": "./img/desengrasante.jpg",
+    "imagen": "./assets/img/desengrasante.jpg",
     "descripcion": "Desengrasante para superficies",
     "stock": 12
   },
@@ -31,7 +31,7 @@
     "nombre": "Rollo de cocina",
     "precio": 1800,
     "categoria": "Limpieza",
-    "imagen": "./img/rollo-cocina.jpg",
+    "imagen": "./assets/img/rollo-cocina.jpg",
     "descripcion": "Rollo de papel para cocina",
     "stock": 15
   },
@@ -40,7 +40,7 @@
     "nombre": "Desinfectante",
     "precio": 1500,
     "categoria": "Limpieza",
-    "imagen": "./img/desinfectante.jpg",
+    "imagen": "./assets/img/desinfectante.jpg",
     "descripcion": "Desinfectante para superficies",
     "stock": 10
   },
@@ -49,7 +49,7 @@
     "nombre": "Jabón de tocador",
     "precio": 1200,
     "categoria": "Higiene",
-    "imagen": "./img/jabon-tocador.jpg",
+    "imagen": "./assets/img/jabon-tocador.jpg",
     "descripcion": "Jabón de tocador para piel sensible",
     "stock": 20
   }

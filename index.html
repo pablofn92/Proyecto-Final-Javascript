@@ -1,26 +1,46 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Simulador de E-commerce - Javascript | Coderhouse - ASINCRONISMO Y APIS</title>
-    <link rel="stylesheet" href="./css/style.css" />
-    <script src="./js/main.js" defer></script>
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulador de E-commerce - JavaScript</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+  <script src="./js/productos.js" defer></script>
+  <script src="./js/carrito.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</head>
 
   <body>
     <header>
-      <h1 id="titulo">Mi Simulador de e-commerce</h1>
+      <img src="./assets/img/banner-header.jpg" alt="Perfumería Napoli - Higiene Personal y Cuidado del Hogar" class="banner-header">
       <nav>
         <ul>
-          <li><a href="#" class="link">Inicio</a></li>
-          <li><a href="#productos" class="link">Productos</a></li>
-          <li><a href="./pages/carrito.html" class="link">Carrito</a></li>
+          <li><a href="./index.html" class="link">✨Inicio✨</a></li>
+          <li><a href="#productos" class="link">Productos 🛍️</a></li>
+          <li><a href="./pages/carrito.html" class="link">Carrito 🛒<span id="contador-carrito"></span></a></li>
         </ul>
       </nav>
     </header>
-    <main>
-      <h2>Productos</h2>
+        <main>
+          <section id="inicio" class="hero animate__animated animate__fadeInDown">
+            <div class="hero-contenido">
+              <h2>Todos los productos para tu hogar en un solo lugar</h2>
+              <p>
+                Explorá nuestro catálogo actualizado, aprovechá el 10% de descuento
+                aplicado y gestioná tu pedido de forma rápida y segura.
+              </p>
+              <a href="#productos" class="hero-boton">Ver catálogo</a>
+            </div>
+            <div class="hero-imagen">
+              <img
+                src="./assets/img/hero-tienda.jpg"
+                alt="Productos de higiene y limpieza para el hogar"
+              />
+            </div>
+          </section>
+
     <form id="form-busqueda">
       <input type="text" id="input-busqueda" placeholder="Buscar productos..." />
       <button type="submit" id="btn-buscar">Buscar</button>
@@ -71,11 +91,9 @@
         </form>
       </section>
 
-      <section class="carrito" id="carrito"></section>
     </main>
     <footer>
-      <span>Simulador de E-commerce - Pablo Napoli &copy;2026</span>
+      <span>Perfumeria Napoli - Powered by JavaScript-Coderhouse &copy;2026</span>
     </footer>
   </body>
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </html>
